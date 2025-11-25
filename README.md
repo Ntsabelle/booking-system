@@ -24,7 +24,7 @@ A simple yet robust Spring Boot booking system designed to handle customer appoi
 - Java 11
 - Spring Boot (Web, Security)
 - JWT for authentication
-- H2 Database
+- started with H2 Database for uick set up then later chaned to postgres sql
 - Maven
 
 ## How It Works
